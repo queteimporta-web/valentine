@@ -214,6 +214,7 @@
         <div class="success-card">
             <h2>¡WIIIII SIIII! ❤️</h2>
             <p>¡WIWIWIWIWIWI Soy la persona más feliz del mundo mi vida! ¡Gracias por aceptar mi cielito! 🫂💗, <¡TE AMOOOOO DEMASIDO CARIÑITO!💖 MUUUUAK MI PRECIOSO 💋</p>
+            <button id="btn-exit">Salir ⬅️</button>
         </div>
     </div>
 
@@ -236,6 +237,7 @@
         /* --- LÓGICA DE BOTONES --- */
         const btnYes = document.getElementById('btn-yes');
         const btnNo = document.getElementById('btn-no');
+        const btnExit = document.getElementById('btn-exit');
         const proposalScreen = document.getElementById('proposal-screen');
         const celebrationScreen = document.getElementById('celebration-screen');
         let noClicks = 0;
@@ -270,6 +272,10 @@
             }, 800);
         });
 
+        btnExit.addEventListener('click', () => {
+            // Recargar la página para volver al estado inicial
+            location.reload();
+        });
         /* --- PÉTALOS --- */
         function scatterPetals() {
             const floor = document.getElementById('floor-petals');
@@ -401,4 +407,5 @@
         }
     </script>
 </body>
+
 </html>
